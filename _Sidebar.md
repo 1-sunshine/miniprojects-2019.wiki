@@ -1,6 +1,7 @@
 ### 팀 규칙
 - [팀 생활 규칙](https://github.com/1-sunshine/miniprojects-2019/wiki/%ED%8C%80-%EC%83%9D%ED%99%9C-%EA%B7%9C%EC%B9%99)
 - [Commit Convention](https://github.com/1-sunshine/miniprojects-2019/wiki/Commit-Convention)
+- [개발 팁](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-%ED%8C%81)
 
 ### 기능 목록
 - [기능 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
