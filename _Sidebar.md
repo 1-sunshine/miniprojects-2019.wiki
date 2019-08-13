@@ -11,4 +11,4 @@
 - [2019-08-13](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### Daily
-- [2019-08-13]()
+- [2019-08-13](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-13-데일리)
