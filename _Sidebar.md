@@ -12,6 +12,9 @@
 - [2019-08-13](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2019-08-14 (1)](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-14-회의록)
 - [2019-08-14 (2)](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-14-회의록-(2))
+
+
 ### Daily
 - [2019-08-13](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-13-데일리)
 - [2019-08-14](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-14-데일리)
+- [2019-08-15] (https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-15-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
