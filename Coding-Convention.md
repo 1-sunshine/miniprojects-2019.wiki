@@ -60,3 +60,5 @@ public class Article extends BaseEntity {
     ....
 }
 ```
+
+- Controller -> Service 데이터 전송 시 Dto / VO 로 보낸다.
