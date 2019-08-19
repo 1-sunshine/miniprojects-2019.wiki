@@ -9,7 +9,7 @@
 ### 기능 목록
 - [전체 기능 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
     - [1주차 기능 구현 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
-
+    - [2주차 기능 구현 목록] (https://github.com/1-sunshine/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 ### 회의록
 - [2019-08-12](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-12-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2019-08-13](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-13-%ED%9A%8C%EC%9D%98%EB%A1%9D)
