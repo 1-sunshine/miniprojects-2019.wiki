@@ -1,6 +1,6 @@
 - Constructor Injection
     - @Autowired 명시적으로 작성
-```
+```Java
 @Controller
 public class IndexController {
     private final UserService userService;
