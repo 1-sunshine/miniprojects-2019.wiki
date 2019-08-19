@@ -16,7 +16,7 @@ public class IndexController {
     - return 만 있을 경우 메서드에 붙여서 사용
     - return 만 있지 않을 경우 한 칸의 공백을 주고 사용
 
-```
+```Java
 @Controller
 public class IndexController {
     ...
@@ -41,7 +41,7 @@ public class IndexController {
     - annotation과 같은 것들이 없을 경우 붙여서 작성
     - annotation이 있을 경우 한 칸의 공백을 주고 작성
 
-```
+```Java
 @Entity
 public class ArticleFeature {
     // annotation이 없을 경우
