@@ -29,7 +29,7 @@ public class IndexController {
 
     // return 외의 로직이 있을 경우
     @PostMapping
-    public String logout(HttpSession httpSession) {
+    public String logout(final HttpSession httpSession) {
         httpSession.invalidate();
 
         return "index";
@@ -62,3 +62,14 @@ public class Article extends BaseEntity {
 ```
 
 - Controller -> Service 데이터 전송 시 Dto / VO 로 보낸다.
+- 매개변수에 final을 명시적으로 작성한다.
+- throw new Exception(); 무조건 한 칸을 뛴다.
+```Java
+public void validCheck(final Long id) {
+    if(this.id.equals(id)) {
+        return;
+    }
+    
+    throw new MismatchException();
+}
+``` 
