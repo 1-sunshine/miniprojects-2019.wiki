@@ -3,8 +3,6 @@
 - [Coding Convention](https://github.com/1-sunshine/miniprojects-2019/wiki/Coding-Convention)
 - [Commit Convention](https://github.com/1-sunshine/miniprojects-2019/wiki/Commit-Convention)
 - [Daily Convection](https://github.com/1-sunshine/miniprojects-2019/wiki/Daily-Convection)
-- [개발 팁](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-%ED%8C%81)
-    - [Git Command](https://github.com/1-sunshine/miniprojects-2019/wiki/Git-Command)
 
 ### 기능 목록
 - [전체 기능 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
@@ -30,4 +28,7 @@
 - [2019-08-19](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-19-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ### 개발팁
-- [추가예정]()
+
+- [개발 팁](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-%ED%8C%81)
+- [Git Command](https://github.com/1-sunshine/miniprojects-2019/wiki/Git-Command)
+- [배포]()
