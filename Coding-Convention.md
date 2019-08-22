@@ -79,3 +79,30 @@ public void validCheck(final Long id) {
     - Controller / Service 메서드 순서를 통일한다.
     - public / 해당 메서드에 해당하는 private / protected 순으로 통일한다.
     - CRUD 보다 GET, POST, PUT, DELETE 로 맞추자는 의견이 많았다.
+
+- Mock
+    - InjectMock은 명시적으로 각 테스트 클래스에서 가지고 있는다.
+    - 나머지 Mock annotation을 작성한 필드는 MockStorage에 저장하고 접근 제어자는 protected를 사용한다.
+
+```Java
+@ExtendWitn(SpringExtension.class)
+class MockStroage {
+    ...
+
+    @Mock
+    protected Comment comment;
+
+    @Mock
+    protected User user;
+
+    ...
+}
+
+class CommentServiceTest extends MockStorage {
+    private static final Long ID = 1L;
+
+    @InjectMocks
+    private CommentService injectCommentService;
+
+    ...
+```
