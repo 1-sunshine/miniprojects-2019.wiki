@@ -61,9 +61,8 @@ public class Article extends BaseEntity {
 }
 ```
 
-- Controller -> Service 데이터 전송 시 Dto / VO 로 보낸다.
-- 매개변수에 final을 명시적으로 작성한다.
 - throw new Exception(); 무조건 한 칸을 뛴다.
+
 ```Java
 public void validCheck(final Long id) {
     if(this.id.equals(id)) {
@@ -74,6 +73,8 @@ public void validCheck(final Long id) {
 }
 ``` 
 
+- Controller -> Service 데이터 전송 시 Dto / VO 로 보낸다.
+- 매개변수에 final을 명시적으로 작성한다.
 - R(Read, GET) C(Create, POST) U(Update, PUT) D(Delete, DELETE) 순으로 메서드를 작성한다.
     - Controller / Service 메서드 순서를 통일한다.
     - CRUD 보다 GET, POST, PUT, DELETE 로 맞추자는 의견이 많았다.
