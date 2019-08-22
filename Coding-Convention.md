@@ -73,3 +73,7 @@ public void validCheck(final Long id) {
     throw new MismatchException();
 }
 ``` 
+
+- R(Read, GET) C(Create, POST) U(Update, PUT) D(Delete, DELETE) 순으로 메서드를 작성한다.
+    - Controller / Service 메서드 순서를 통일한다.
+    - CRUD 보다 GET, POST, PUT, DELETE 로 맞추자는 의견이 많았다.
