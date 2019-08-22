@@ -77,4 +77,5 @@ public void validCheck(final Long id) {
 - 매개변수에 final을 명시적으로 작성한다.
 - R(Read, GET) C(Create, POST) U(Update, PUT) D(Delete, DELETE) 순으로 메서드를 작성한다.
     - Controller / Service 메서드 순서를 통일한다.
+    - public / 해당 메서드에 해당하는 private / protected 순으로 통일한다.
     - CRUD 보다 GET, POST, PUT, DELETE 로 맞추자는 의견이 많았다.
