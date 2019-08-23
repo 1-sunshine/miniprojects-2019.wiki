@@ -32,3 +32,4 @@
 - [개발 팁](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-%ED%8C%81)
 - [Git Command](https://github.com/1-sunshine/miniprojects-2019/wiki/Git-Command)
 - [배포](https://github.com/1-sunshine/miniprojects-2019/wiki/%EB%B0%B0%ED%8F%AC)
+- [Mock](https://github.com/1-sunshine/miniprojects-2019/wiki/Mock-을-이용한-테스트)
