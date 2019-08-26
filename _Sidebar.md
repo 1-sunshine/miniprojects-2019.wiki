@@ -4,6 +4,12 @@
 - [Commit Convention](https://github.com/1-sunshine/miniprojects-2019/wiki/Commit-Convention)
 - [Daily Convection](https://github.com/1-sunshine/miniprojects-2019/wiki/Daily-Convection)
 
+### 개발팁
+- [개발 팁](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-%ED%8C%81)
+- [Git Command](https://github.com/1-sunshine/miniprojects-2019/wiki/Git-Command)
+- [배포](https://github.com/1-sunshine/miniprojects-2019/wiki/%EB%B0%B0%ED%8F%AC)
+- [Mock](https://github.com/1-sunshine/miniprojects-2019/wiki/Mock-을-이용한-테스트)
+
 ### 기능 목록
 - [전체 기능 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
     - [1주차 기능 구현 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
@@ -30,10 +36,3 @@
 ### 회고록
 - [2019-08-19](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-19-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [2019-08-23](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-23-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
-### 개발팁
-
-- [개발 팁](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-%ED%8C%81)
-- [Git Command](https://github.com/1-sunshine/miniprojects-2019/wiki/Git-Command)
-- [배포](https://github.com/1-sunshine/miniprojects-2019/wiki/%EB%B0%B0%ED%8F%AC)
-- [Mock](https://github.com/1-sunshine/miniprojects-2019/wiki/Mock-을-이용한-테스트)
