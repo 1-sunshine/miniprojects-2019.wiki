@@ -37,6 +37,7 @@
 - [2019-08-26](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-26-데일리)
 - [2019-08-27](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-27-데일리)
 - [2019-08-29](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-29-데일리)
+- [2019-08-30](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-30-데일리)
 
 ### 회고록
 - [2019-08-19](https://github.com/1-sunshine/miniprojects-2019/wiki/2019-08-19-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
