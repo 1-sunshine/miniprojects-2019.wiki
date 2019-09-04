@@ -11,6 +11,7 @@
 - [배포-2](https://github.com/1-sunshine/miniprojects-2019/wiki/%EB%B0%B0%ED%8F%AC-2)
 - [Mock](https://github.com/1-sunshine/miniprojects-2019/wiki/Mock-을-이용한-테스트)
 - [nginx](https://github.com/1-sunshine/miniprojects-2019/wiki/nginx)
+- [빌드 전 테스트](https://github.com/1-sunshine/miniprojects-2019/wiki/%EB%B9%8C%EB%93%9C-%EC%A0%84-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ### 기능 목록
 - [전체 기능 목록](https://github.com/1-sunshine/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
